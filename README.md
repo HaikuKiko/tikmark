@@ -2,7 +2,7 @@
 
 **Tikmark reads student writing, from typed text or photos of handwritten pages, and returns corrections and feedback in a layout teachers can copy straight onto the paper or share.**
 
-Live demo: https://tikmark.app
+**Try it live: [tikmark.app](https://tikmark.app)** (opens writing practice, where anyone can get feedback on a piece of writing).
 
 ![A student's handwritten writing, marked line by line with each correction shown in place](docs/media/marked-writing.png)
 
