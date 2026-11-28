@@ -77,9 +77,13 @@ deno test --config supabase/functions/assess-writing/deno.json supabase/
 
 To see Tikmark working, visit https://tikmark.app or get in touch for a demo.
 
-## Status and roadmap
+## In real use
 
-**Status:** in use at a top UK English language school: about 30 students, in a class shared by several teachers. General English and IELTS Task 2 marking, class-set uploads, and shared reports are built and live.
+Tikmark is in use at a top UK English language school, by **several teachers and more than 30 students**. Teachers photograph or scan a class's handwritten writing, upload it as one class set, and get each student's work read, marked and filed under their name. They copy the corrections onto the paper in class, share the reports with students, and keep a record of each student's levels across the term.
+
+Why it exists: marking handwritten writing carefully takes a teacher many hours a week, and the feedback is hard to keep consistent between teachers who share a class. Tikmark does the first, slow pass: reading the handwriting, finding every mistake, and estimating a level against the same criteria every time. The teacher then checks it, adjusts it and hands it back. The teacher stays in charge of the marking, and the feedback comes back faster and more consistently.
+
+**Built and live:** General English marking (CEFR levels and four areas), IELTS Writing Task 2 marking (band scores for the four criteria), class-set uploads from PDFs or photos, handwriting reading with flagged guesses, every mistake listed in order for copying onto paper, shareable text and PDF reports, teacher accounts and classes, and a calibration check against teachers' own marks.
 
 **Next:**
 
@@ -91,7 +95,11 @@ To see Tikmark working, visit https://tikmark.app or get in touch for a demo.
 
 ## About
 
-Built by Gregory Ball, an English teacher and developer, to cut the time spent marking handwritten class writing. Questions, or interested in working together? Email [gjballvn@gmail.com](mailto:gjballvn@gmail.com).
+Tikmark is designed and built by **Gregory Ball**, an English language teacher and developer. It grew out of his own marking: he built it for the classes he teaches and the teachers he shares them with, so each feature answers a real need in the classroom. He is responsible for the whole product: the design, the interface, the database and access rules, and the AI marking instructions and how they are checked against teachers' marks.
+
+It's one of a small set of classroom apps he has built on his own private toolkit, alongside a live speaking-practice app.
+
+Questions, a demo, or interested in working together? Email [gjballvn@gmail.com](mailto:gjballvn@gmail.com).
 
 ## Licence
 
