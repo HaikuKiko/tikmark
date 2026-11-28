@@ -4,7 +4,7 @@
 
 Live demo: https://tikmark.app
 
-![Screenshot: a marked essay with corrections underlined](docs/media/feedback-general.png)
+![A student's handwritten writing, marked line by line with each correction shown in place](docs/media/marked-writing.png)
 
 ## What it does
 
@@ -35,6 +35,21 @@ English teachers who mark a lot of handwritten writing, especially in language s
 - **Calibration check.** A script compares the app's IELTS bands with a teacher's own marks on a set of essays and prints how closely they agree (`supabase/calibration/`).
 - **Saved results and a fresh re-mark.** The same page uploaded again within 7 days returns the saved result at no cost. "Read and mark again" asks for a fresh reading and marking.
 - **Privacy by default.** The writing is sent only to the AI model for marking. Usage records hold word counts and levels, never the writing. Sessions and names are deleted after 30 days by a nightly job.
+
+## Screenshots
+
+All students, essays and classes in these screenshots are invented.
+
+| | |
+|---|---|
+| ![Uploading a class set of four handwritten pages](docs/media/class-set-upload.png) | ![The class set after marking: a score and level for each student](docs/media/class-set-overview.png) |
+| **Upload a class set** from a PDF or photos. | **Every student marked**, with a score and a level. |
+| ![The handwritten page next to the text the app read, with a guessed word highlighted](docs/media/handwriting-reading.png) | ![A student's score, level and the four areas](docs/media/feedback-general.png) |
+| **Check the reading** against the paper; guessed words are highlighted. | **Score and level** for each of the four areas. |
+| ![Corrections listed by line, ready to copy onto the paper](docs/media/corrections-to-copy.png) | ![IELTS Task 2 band scores for the four criteria with the essay marked](docs/media/ielts-bands.png) |
+| **Corrections by line**, to copy onto the paper. | **IELTS Task 2** band scores and corrections. |
+| ![Sharing the report as a PDF, print or plain text](docs/media/share-report.png) | ![A student getting feedback on their own phone](docs/media/phone-student.png) |
+| **Share the report** as a PDF, print or plain text. | **Students can use it too**, on their phones. |
 
 ## How it works
 
